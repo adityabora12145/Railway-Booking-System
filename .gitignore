@@ -1,0 +1,12 @@
+# Sensitive user data (DO NOT UPLOAD)
+backend/users.json
+backend/wallet.json
+backend/refunds.json
+backend/passenger.txt
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log

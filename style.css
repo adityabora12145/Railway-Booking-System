@@ -1,0 +1,910 @@
+html {
+  scroll-behavior: smooth;
+}
+/* Basic Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Use a common font */
+    background-color: #f4f7f9; /* Light background for the features section */
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* --- 1. Navigation Bar Styling --- */
+.main-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #176fc1; /* RailYatri blue */
+}
+
+/* Placeholder for a logo image */
+.logo-img {
+    width: 25px; 
+    height: 25px;
+    margin-right: 5px;
+    /* In a real project, this would be the actual SVG/PNG */
+    content: '🚆'; /* Visual placeholder */
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    padding: 10px 0;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: #176fc1;
+}
+
+.nav-link.active {
+    color: #176fc1;
+    font-weight: bold;
+}
+
+.right-nav {
+    display: flex;
+    align-items: center;
+}
+
+.save-button {
+    background-color: #4CAF50; /* Green color */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* --- 2. Main Booking Section (Hero) Styling --- */
+.hero-section {
+    background-color: #176fc1; /* Main blue background */
+    color: white;
+    padding: 30px 0 100px; /* Extra padding at bottom for the form to 'hang' */
+    position: relative; /* Context for potential background image/pattern */
+    /* Add a subtle train image pattern here if needed, as seen in the screenshot */
+    background-image: url('images/background.png'); /* Placeholder for a repeating train pattern */
+    background-size: cover;
+}
+
+.breadcrumb {
+    font-size: 0.9em;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.hero-subtitle {
+    font-size: 1.1em;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* Booking Form */
+.booking-form {
+    background-color: white;
+    color: #333;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.input-group {
+    flex-grow: 1;
+    padding: 0 10px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 5px 0;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 1.2em;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-bottom-color: #176fc1;
+}
+
+.swap-button {
+    background: none;
+    border: 1px solid #ccc;
+    color: #176fc1;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 15px 0 0 0; /* Adjust vertical position */
+}
+
+/* Date Input and Navigation */
+.date-input {
+    min-width: 150px; /* Give date field enough space */
+    border-right: 1px solid #eee;
+    padding-right: 20px;
+}
+
+.date-nav {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px; /* Aligns with the input fields */
+}
+
+.date-item {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    color: #555;
+    font-size: 0.9em;
+    padding: 5px;
+}
+
+.date-item.active {
+    background-color: #176fc1;
+    color: white;
+    border-color: #176fc1;
+}
+
+.date-item .day {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* Search Trains Button — matches Optimal Route button */
+.search-button {
+  background: linear-gradient(135deg, #176fc1, #2196f3);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 10px auto;
+}
+
+.search-button:hover {
+  background: linear-gradient(135deg, #0d47a1, #1565c0);
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* --- 3. Feature Section Styling --- */
+.features-section {
+    padding: 60px 0;
+}
+
+.features-title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.feature-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns for the 4 cards */
+    gap: 30px;
+    text-align: center;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #eee;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.card-icon {
+    font-size: 2.5em; /* Use an actual icon font here */
+    margin-bottom: 15px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+}
+
+/* Custom background colors for the cards based on the screenshot (Approximation) */
+.icon-pnr { background-color: #e0f7fa; color: #00bcd4; } 
+.icon-cash { background-color: #fffde7; color: #ffeb3b; }
+.icon-clock { background-color: #fbe9e7; color: #ff5722; }
+.icon-secure { background-color: #e8f5e9; color: #4caf50; }
+
+.card-heading {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #176fc1;
+}
+
+.card-text {
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* Train Results Section */
+.train-results {
+  margin-top: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.train-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.train-info {
+  flex-grow: 1;
+}
+#trainList {
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+
+.book-btn {
+  background-color: #176fc1;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Mode Selector */
+.mode-select {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 15px 0;
+}
+
+.mode-option {
+  background: linear-gradient(120deg, #e3f2fd, #bbdefb);
+  border: 2px solid #1976d2;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mode-option input {
+  display: none;
+}
+
+.mode-option:hover {
+  transform: scale(1.05);
+  background: linear-gradient(120deg, #bbdefb, #90caf9);
+}
+
+.mode-option input:checked + span {
+  color: white;
+  background: #1976d2;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* Find Optimal Route Button */
+.optimal-btn {
+  background: linear-gradient(135deg, #176fc1, #2196f3);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: block;
+  margin: 10px auto;
+}
+
+.optimal-btn:hover {
+  background: linear-gradient(135deg, #0d47a1, #1565c0);
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* === Booking Modal === */
+.modal {
+  display: none;               /* Hidden by default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dim background */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow-y: auto;            /* ✅ makes modal content scrollable */
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;            /* ✅ limit height to viewport */
+  overflow-y: auto;            /* ✅ enables scrolling inside box */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  animation: fadeIn 0.3 ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 25px;
+  cursor: pointer;
+  color: #555;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+.modal-content h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+#passengerDetails {
+  margin-top: 15px;
+}
+
+.passenger-card {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.confirm-btn {
+  background: linear-gradient(135deg, #176fc1, #2196f3);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+  margin: 10px auto;
+}
+
+.confirm-btn:hover {
+  background: linear-gradient(135deg, #0d47a1, #1565c0);
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.booking-box {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 25px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  border-top: 5px solid #007bff;
+  animation: fadeIn 0.4s ease;
+}
+
+.booking-box label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.booking-box input,
+.booking-box select {
+  width: 90%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.booking-box input:focus,
+.booking-box select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.confirm-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.confirm-btn:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+
+
+/* === Confirmation Modal === */
+.confirm-box {
+  text-align: center;
+  background: #ffffff;
+  border: 3px solid #2196f3;
+  border-radius: 15px;
+}
+
+#confirm-details {
+  margin-top: 15px;
+  text-align: left;
+}
+
+.confirm-card {
+  background: #e3f2fd;
+  border-left: 4px solid #2196f3;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.confirm-card p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+.confirm-box h2 {
+  color: #1565c0;
+  margin-bottom: 10px;
+}
+
+
+/* === My Bookings Section === */
+#myBookingsSection {
+  background: #f4f8ff;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 40px auto;
+  width: 80%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#myBookingsSection h2 {
+  text-align: center;
+  color: #0056b3;
+  margin-bottom: 20px;
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.booking-card {
+  background: white;
+  border-left: 5px solid #007bff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.booking-card:hover {
+  transform: translateY(-4px);
+}
+
+.booking-card p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.cancel-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.cancel-btn:hover {
+  background-color: #b71c1c;
+  transform: scale(1.05);
+}
+
+/* ====== Ticket Status Badges ====== */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  font-size: 13px;
+  display: inline-block;
+  margin-left: 5px;
+}
+
+.status-badge.cnf {
+  background-color: #28a745; /* Green */
+}
+
+.status-badge.rac {
+  background-color: #ff9800; /* Orange */
+}
+
+.status-badge.cancelled {
+  background-color: #dc3545; /* Red for cancelled */
+}
+
+.wallet-container {
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.wallet-card, .refund-card {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 60%;
+  text-align: center;
+}
+
+.wallet-card h2 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+/* 🌟 Refund History Section Styling */
+.refund-history {
+  margin-top: 30px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: transform 0.3s ease;
+}
+
+.refund-history:hover {
+  transform: scale(1.01);
+}
+
+.refund-history h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #0078ff;
+  font-weight: 600;
+}
+
+/* 🌈 Refund Table */
+#refundTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Poppins', sans-serif;
+}
+
+#refundTable th, #refundTable td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+#refundTable th {
+  background: linear-gradient(120deg, #0078ff, #00b4d8);
+  color: white;
+  font-weight: 500;
+}
+
+#refundTable tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+#refundTable tr:hover {
+  background-color: #eaf6ff;
+  transition: 0.2s;
+}
+
+#refundTable td {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+  #refundTable th, #refundTable td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+  .refund-history {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+
+/* 🔐 Authentication Pages */
+.auth-container {
+  width: 350px;
+  margin: 100px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  text-align: center;
+}
+
+.auth-container h2 {
+  color: #0078ff;
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.auth-container button {
+  width: 95%;
+  background: linear-gradient(120deg, #0078ff, #00b4d8);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  background: linear-gradient(120deg, #00b4d8, #0078ff);
+}
+
+.auth-container p {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+
+/* ================================
+   ⭐ PNR STATUS SECTION (UI)
+=================================*/
+
+.pnr-section {
+  margin-top: 40px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.pnr-title {
+  text-align: center;
+  color: #0056b3;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.pnr-box {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.pnr-input {
+  width: 300px;
+  padding: 12px 15px;
+  border: 2px solid #007bff;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.pnr-input:focus {
+  border-color: #004b9a;
+  box-shadow: 0 0 6px rgba(0, 91, 154, 0.4);
+}
+
+.pnr-btn {
+  background: linear-gradient(135deg, #176fc1, #2196f3);
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pnr-btn:hover {
+  background: linear-gradient(135deg, #0d47a1, #1565c0);
+  transform: scale(1.05);
+}
+
+.pnr-result {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.pnr-card {
+  background: #e3f2fd;
+  padding: 20px;
+  width: 60%;
+  border-radius: 12px;
+  border-left: 6px solid #2196f3;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.pnr-card h3 {
+  margin-bottom: 10px;
+  color: #0d47a1;
+}
+
+.pnr-card p {
+  font-size: 1rem;
+  margin: 6px 0;
+}
+
+.pnr-status {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+}
+
+.pnr-status.cnf {
+  background: #28a745;
+}
+
+.pnr-status.cancelled {
+  background: #dc3545;
+}
+
+.pnr-status.rac {
+  background: #ff9800;
+}
+
+.status-badge.wl {
+  background-color: #dc3545; /* Red like cancelled */
+}
+
+
+.suggestions-box {
+  position: absolute;
+  background: white;
+  border: 1px solid #ddd;
+  width: 100%;
+  max-height: 180px;
+  overflow-y: auto;
+  display: none;
+  z-index: 1000;
+  border-radius: 5px;
+}
+
+.suggestions-box div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.suggestions-box div:hover {
+  background: #efefef;
+}
+
+.input-group {
+  position: relative;
+}

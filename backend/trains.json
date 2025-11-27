@@ -1,0 +1,562 @@
+[
+  {
+    "train_no": 12001,
+    "train_name": "Shatabdi Express",
+    "source": "delhi",
+    "destination": "lucknow",
+    "departure": "06:00",
+    "arrival": "12:30",
+    "classes": {
+      "Sleeper": {
+        "total": 5,
+        "available": 5,
+        "fare": 150,
+        "seats": []
+      },
+      "AC": {
+        "total": 3,
+        "available": 3,
+        "fare": 550,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 80,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 12003,
+    "train_name": "Gomti Express",
+    "source": "delhi",
+    "destination": "lucknow",
+    "departure": "09:00",
+    "arrival": "16:00",
+    "classes": {
+      "Sleeper": {
+        "total": 5,
+        "available": 5,
+        "fare": 180,
+        "seats": []
+      },
+      "AC": {
+        "total": 3,
+        "available": 3,
+        "fare": 600,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 90,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 12005,
+    "train_name": "Lucknow Mail",
+    "source": "delhi",
+    "destination": "lucknow",
+    "departure": "13:30",
+    "arrival": "20:45",
+    "classes": {
+      "Sleeper": {
+        "total": 6,
+        "available": 6,
+        "fare": 170,
+        "seats": []
+      },
+      "AC": {
+        "total": 4,
+        "available": 4,
+        "fare": 650,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 85,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 12007,
+    "train_name": "Double Decker Express",
+    "source": "delhi",
+    "destination": "lucknow",
+    "departure": "18:00",
+    "arrival": "01:30",
+    "classes": {
+      "Sleeper": {
+        "total": 4,
+        "available": 4,
+        "fare": 160,
+        "seats": []
+      },
+      "AC": {
+        "total": 2,
+        "available": 2,
+        "fare": 590,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 80,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 13005,
+    "train_name": "Amritsar Mail",
+    "source": "delhi",
+    "destination": "amritsar",
+    "departure": "07:40",
+    "arrival": "14:00",
+    "classes": {
+      "Sleeper": {
+        "total": 6,
+        "available": 6,
+        "fare": 200,
+        "seats": []
+      },
+      "AC": {
+        "total": 4,
+        "available": 4,
+        "fare": 600,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 90,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 13007,
+    "train_name": "Punjab Mail",
+    "source": "delhi",
+    "destination": "amritsar",
+    "departure": "10:30",
+    "arrival": "17:15",
+    "classes": {
+      "Sleeper": {
+        "total": 6,
+        "available": 6,
+        "fare": 220,
+        "seats": []
+      },
+      "AC": {
+        "total": 4,
+        "available": 4,
+        "fare": 630,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 95,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 13011,
+    "train_name": "Golden Temple Mail",
+    "source": "delhi",
+    "destination": "amritsar",
+    "departure": "14:20",
+    "arrival": "21:30",
+    "classes": {
+      "Sleeper": {
+        "total": 7,
+        "available": 7,
+        "fare": 210,
+        "seats": []
+      },
+      "AC": {
+        "total": 4,
+        "available": 4,
+        "fare": 650,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 100,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 13015,
+    "train_name": "Intercity Express",
+    "source": "delhi",
+    "destination": "amritsar",
+    "departure": "19:50",
+    "arrival": "02:10",
+    "classes": {
+      "Sleeper": {
+        "total": 5,
+        "available": 5,
+        "fare": 190,
+        "seats": []
+      },
+      "AC": {
+        "total": 3,
+        "available": 3,
+        "fare": 570,
+        "seats": []
+      },
+      "General": {
+        "total": 10,
+        "available": 10,
+        "fare": 75,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 14015,
+    "train_name": "Sarvodaya Express",
+    "source": "mumbai",
+    "destination": "delhi",
+    "departure": "08:55",
+    "arrival": "22:30",
+    "classes": {
+      "Sleeper": {
+        "total": 9,
+        "available": 9,
+        "fare": 300,
+        "seats": []
+      },
+      "AC": {
+        "total": 0,
+        "available": 0,
+        "fare": 850,
+        "seats": []
+      },
+      "General": {
+        "total": 5,
+        "available": 5,
+        "fare": 120,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 14017,
+    "train_name": "Rajdhani Express",
+    "source": "mumbai",
+    "destination": "delhi",
+    "departure": "11:20",
+    "arrival": "20:50",
+    "classes": {
+      "Sleeper": {
+        "total": 7,
+        "available": 7,
+        "fare": 320,
+        "seats": []
+      },
+      "AC": {
+        "total": 6,
+        "available": 6,
+        "fare": 1200,
+        "seats": []
+      },
+      "General": {
+        "total": 6,
+        "available": 6,
+        "fare": 110,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 14019,
+    "train_name": "August Kranti Express",
+    "source": "mumbai",
+    "destination": "delhi",
+    "departure": "16:40",
+    "arrival": "06:00",
+    "classes": {
+      "Sleeper": {
+        "total": 95,
+        "available": 95,
+        "fare": 310,
+        "seats": []
+      },
+      "AC": {
+        "total": 55,
+        "available": 55,
+        "fare": 900,
+        "seats": []
+      },
+      "General": {
+        "total": 170,
+        "available": 170,
+        "fare": 115,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 14021,
+    "train_name": "Duronto Express",
+    "source": "mumbai",
+    "destination": "delhi",
+    "departure": "21:30",
+    "arrival": "09:15",
+    "classes": {
+      "Sleeper": {
+        "total": 85,
+        "available": 85,
+        "fare": 350,
+        "seats": []
+      },
+      "AC": {
+        "total": 45,
+        "available": 45,
+        "fare": 950,
+        "seats": []
+      },
+      "General": {
+        "total": 150,
+        "available": 150,
+        "fare": 120,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 16021,
+    "train_name": "Chennai Express",
+    "source": "bangalore",
+    "destination": "chennai",
+    "departure": "09:30",
+    "arrival": "14:45",
+    "classes": {
+      "Sleeper": {
+        "total": 70,
+        "available": 70,
+        "fare": 180,
+        "seats": []
+      },
+      "AC": {
+        "total": 40,
+        "available": 40,
+        "fare": 450,
+        "seats": []
+      },
+      "General": {
+        "total": 120,
+        "available": 120,
+        "fare": 100,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 16023,
+    "train_name": "Brindavan Express",
+    "source": "bangalore",
+    "destination": "chennai",
+    "departure": "12:15",
+    "arrival": "17:20",
+    "classes": {
+      "Sleeper": {
+        "total": 60,
+        "available": 60,
+        "fare": 160,
+        "seats": []
+      },
+      "AC": {
+        "total": 38,
+        "available": 38,
+        "fare": 480,
+        "seats": []
+      },
+      "General": {
+        "total": 110,
+        "available": 110,
+        "fare": 90,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 16025,
+    "train_name": "SBC MAS Express",
+    "source": "bangalore",
+    "destination": "chennai",
+    "departure": "16:50",
+    "arrival": "22:00",
+    "classes": {
+      "Sleeper": {
+        "total": 65,
+        "available": 65,
+        "fare": 170,
+        "seats": []
+      },
+      "AC": {
+        "total": 42,
+        "available": 42,
+        "fare": 520,
+        "seats": []
+      },
+      "General": {
+        "total": 130,
+        "available": 130,
+        "fare": 95,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 16027,
+    "train_name": "Double Decker Express",
+    "source": "bangalore",
+    "destination": "chennai",
+    "departure": "20:30",
+    "arrival": "01:40",
+    "classes": {
+      "Sleeper": {
+        "total": 55,
+        "available": 55,
+        "fare": 150,
+        "seats": []
+      },
+      "AC": {
+        "total": 35,
+        "available": 35,
+        "fare": 500,
+        "seats": []
+      },
+      "General": {
+        "total": 110,
+        "available": 110,
+        "fare": 85,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 17012,
+    "train_name": "Hyderabad Express",
+    "source": "hyderabad",
+    "destination": "mumbai",
+    "departure": "10:00",
+    "arrival": "21:00",
+    "classes": {
+      "Sleeper": {
+        "total": 80,
+        "available": 80,
+        "fare": 250,
+        "seats": []
+      },
+      "AC": {
+        "total": 45,
+        "available": 45,
+        "fare": 750,
+        "seats": []
+      },
+      "General": {
+        "total": 130,
+        "available": 130,
+        "fare": 100,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 17014,
+    "train_name": "Charminar Express",
+    "source": "hyderabad",
+    "destination": "mumbai",
+    "departure": "13:45",
+    "arrival": "23:50",
+    "classes": {
+      "Sleeper": {
+        "total": 75,
+        "available": 75,
+        "fare": 260,
+        "seats": []
+      },
+      "AC": {
+        "total": 50,
+        "available": 50,
+        "fare": 770,
+        "seats": []
+      },
+      "General": {
+        "total": 140,
+        "available": 140,
+        "fare": 105,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 17016,
+    "train_name": "Deccan Express",
+    "source": "hyderabad",
+    "destination": "mumbai",
+    "departure": "17:00",
+    "arrival": "04:15",
+    "classes": {
+      "Sleeper": {
+        "total": 85,
+        "available": 85,
+        "fare": 270,
+        "seats": []
+      },
+      "AC": {
+        "total": 48,
+        "available": 48,
+        "fare": 800,
+        "seats": []
+      },
+      "General": {
+        "total": 150,
+        "available": 150,
+        "fare": 110,
+        "seats": []
+      }
+    }
+  },
+  {
+    "train_no": 17018,
+    "train_name": "Indrayani Express",
+    "source": "hyderabad",
+    "destination": "mumbai",
+    "departure": "21:30",
+    "arrival": "08:40",
+    "classes": {
+      "Sleeper": {
+        "total": 90,
+        "available": 90,
+        "fare": 280,
+        "seats": []
+      },
+      "AC": {
+        "total": 52,
+        "available": 52,
+        "fare": 820,
+        "seats": []
+      },
+      "General": {
+        "total": 160,
+        "available": 160,
+        "fare": 120,
+        "seats": []
+      }
+    }
+  }
+]

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Rail Connect</title>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="container nav-container">
+        <div class="logo">
+          <img src="images/train.png" alt="RailYatri Logo" class="logo-img" />
+          <span class="logo-text">Rail Connect</span>
+        </div>
+        <nav class="nav-menu">
+          <a href="#" class="nav-link active">Train Tickets</a>
+          <a href="#" class="nav-link" id="myBookingsLink">My Bookings</a>
+          <a href="wallet.html" class="nav-link" id="walletLink">Wallet</a>
+          <a href="#pnr-section" class="nav-link">PNR Status</a>
+          <a href="#" id="logoutBtn">Logout</a>
+          <li id="userGreeting"></li>
+        </nav>
+      </div>
+    </header>
+
+    <main class="hero-section">
+      <div class="container hero-content">
+        <div class="breadcrumb">Home / Train Tickets</div>
+
+        <h1 class="hero-title">Train Ticket Booking</h1>
+        <p class="hero-subtitle">IRCTC Authorized Partner</p>
+
+        <form class="booking-form">
+          <div class="input-group">
+            <label for="from">From Station</label>
+            <input type="text" id="from" placeholder="From Station" />
+            <div id="from-suggestions" class="suggestions-box"></div>
+            <!-- added -->
+          </div>
+
+          <button type="button" class="swap-button">↔</button>
+
+          <div class="input-group">
+            <label for="to">To Station</label>
+            <input type="text" id="to" placeholder="To Station" />
+            <div id="to-suggestions" class="suggestions-box"></div>
+            <!-- added -->
+          </div>
+
+          <div class="input-group date-input">
+            <label for="date">Departure Date</label>
+            <input type="date" id="date" name="date" min="" required />
+          </div>
+
+          <div class="mode-select">
+            <label class="mode-option">
+              <input type="radio" name="mode" value="cost" checked />
+              <span>💰 Cost-Effective</span>
+            </label>
+            <label class="mode-option">
+              <input type="radio" name="mode" value="time" />
+              <span>⏱️ Time-Effective</span>
+            </label>
+          </div>
+
+          <button
+            type="button"
+            class="optimal-btn"
+            onclick="findOptimalRoute()"
+          >
+            Find Optimal Route
+          </button>
+
+          <button type="submit" class="search-button">Search Trains</button>
+        </form>
+      </div>
+    </main>
+
+    <section
+      id="train-results"
+      class="train-results container"
+      style="display: none"
+    >
+      <h2>Available Trains</h2>
+      <div id="train-list"></div>
+    </section>
+
+    <section id="optimal-result" class="train-results container"></section>
+
+    <!-- 📌 PNR Status Section -->
+    <section
+      id="pnr-section"
+      class="pnr-section container"
+      style="display: none"
+    >
+      <h2 class="pnr-title">🔎 Check PNR Status</h2>
+
+      <div class="pnr-box">
+        <input
+          type="text"
+          id="pnrInput"
+          class="pnr-input"
+          placeholder="Enter PNR Number"
+        />
+        <button class="pnr-btn" onclick="checkPNR()">Check Status</button>
+      </div>
+
+      <div id="pnrResult" class="pnr-result"></div>
+    </section>
+
+    <section class="features-section">
+      <div class="container">
+        <h2 class="features-title">Why book from Rail Connect</h2>
+        <div class="feature-cards">
+          <div class="card">
+            <div class="card-icon icon-pnr">🚂</div>
+            <h3 class="card-heading">
+              Get Live Train Status, PNR Status, Time Table & More
+            </h3>
+            <p class="card-text">
+              Plan your journey smoothly & without any hassles.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon icon-cash">💰</div>
+            <h3 class="card-heading">Extra Savings with RY Cash</h3>
+            <p class="card-text">
+              Earn & use RY Cash to get discounts on train bookings
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon icon-clock">⏱️</div>
+            <h3 class="card-heading">Book Train Tickets Within 2 Minutes</h3>
+            <p class="card-text">
+              Customized experience for a superfast booking
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon icon-secure">🔒</div>
+            <h3 class="card-heading">Secure Payment Gateway</h3>
+            <p class="card-text">
+              Designed to provide you a safe booking experience
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+      <div class="modal-content booking-box">
+        <span class="close-btn" onclick="closeBookingForm()">&times;</span>
+        <h2>🚆 Passenger Details</h2>
+
+        <label for="ticketCount">Number of Tickets:</label>
+        <input
+          type="number"
+          id="ticketCount"
+          min="1"
+          max="6"
+          value="1"
+          required
+        />
+
+        <label for="coachType">Select Coach:</label>
+        <select id="coachType" required>
+          <option value="">-- Choose Coach --</option>
+          <option value="Sleeper">Sleeper (₹)</option>
+          <option value="AC">AC (₹₹)</option>
+          <option value="General">General (₹)</option>
+        </select>
+
+        <div id="passengerDetails"></div>
+
+        <button id="confirmBookingBtn" class="confirm-btn">
+          Confirm Booking
+        </button>
+      </div>
+    </div>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="confirmModal" class="modal">
+      <div class="modal-content confirm-box">
+        <span class="close-btn" onclick="closeConfirmModal()">&times;</span>
+        <h2>✅ Booking Confirmed!</h2>
+        <p id="confirm-message"></p>
+        <div id="confirm-details"></div>
+        <button class="confirm-btn" onclick="closeConfirmModal()">Close</button>
+      </div>
+    </div>
+
+    <!-- My Bookings Section -->
+    <section
+      id="myBookingsSection"
+      class="train-results container"
+      style="display: none"
+    >
+      <h2>📜 My Bookings</h2>
+      <div id="bookingsContainer" class="bookings-list"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
